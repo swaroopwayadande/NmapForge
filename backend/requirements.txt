@@ -1,0 +1,7 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+pydantic>=2.9,<3.0
+# Native desktop window. On Linux pywebview uses the distro's GTK/WebKit
+# bindings (install python3-gi + gir1.2-webkit2-*); on Windows/macOS pip pulls
+# the native backend dependencies automatically.
+pywebview>=6.0,<7.0
